@@ -255,7 +255,6 @@ import type {
 ## スポンサー
 
 - [AI Prompt Card](https://aipromptcard.app)：シェアできる AI プロンプトカードを生成
-- [Convert Image to WebP](https://convertimagetowebp.app)：オフラインで画像を WebP に変換
 - [Open Agent Skills](https://openagentskills.dev)
 - [Tools Online](https://toolsonline.run)
 - [UI UX Pro Max Skill](https://ui-ux-pro-max-skill.com)

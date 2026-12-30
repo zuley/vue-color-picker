@@ -253,7 +253,6 @@ Yes. `Tab` to focus, `Enter` / `Space` to activate, `Esc` to close, and ARIA rol
 ## Sponsors
 
 - [AI Prompt Card](https://aipromptcard.app): Generate shareable AI Prompt cards
-- [Convert Image to WebP](https://convertimagetowebp.app): Offline image to WebP converter
 - [Open Agent Skills](https://openagentskills.dev)
 - [Tools Online](https://toolsonline.run)
 - [UI UX Pro Max Skill](https://ui-ux-pro-max-skill.com)

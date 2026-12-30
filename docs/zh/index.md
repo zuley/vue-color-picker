@@ -255,7 +255,6 @@ import type {
 ## 赞助
 
 - [AI Prompt Card](https://aipromptcard.app)：生成可分享的 AI Prompt 卡片
-- [Convert Image to WebP](https://convertimagetowebp.app)：离线图片转 WebP
 - [Open Agent Skills](https://openagentskills.dev)
 - [Tools Online](https://toolsonline.run)
 - [UI UX Pro Max Skill](https://ui-ux-pro-max-skill.com)
